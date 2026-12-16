@@ -36,10 +36,10 @@ assets/04-Event-Badge.png	Lanyard Event Badge	Arm's length		Compact vertical gri
 
 **Visual System Notes**
 
-• Typography: [Headline font] for titles and [Body font] for details
+• Typography: Single-family hierarchy using Inter, Inter Black (900) for titles and display headings paired with Inter Regular (400) for body copy and supporting details
 
 
-• Color Palette: [Primary hex], [Accent hex], and [Background/Neutral hex]
+• Color Palette: C4F300, 2C3210, and 050B03
 
 
 • Layout Choices: Tighter multi-section grids for close reading on the leaflet, high-contrast role labels with top-margin clearance for the lanyard clip on the event badges, and larger scale contrast with generous breathing room on the banner. 
